@@ -1,0 +1,9 @@
+{
+  "name": "atelier-sora-print-gallery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimalist fine art print gallery with limited-edition tracking and Stripe Checkout.",
+  "dependencies": {
+    "stripe": "^17.4.0"
+  }
+}

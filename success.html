@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Confirmed — Zelie Rose</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Zelie Rose</a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html#works">Works</a>
+        <a href="about.html">About &amp; Studio</a>
+        <a href="index.html#editions">Editions</a>
+      </nav>
+      <div class="header-actions"></div>
+    </div>
+  </header>
+
+  <main class="success-section">
+    <div class="container">
+      <div class="success-card">
+        <h1>Thank you for collecting.</h1>
+        <p id="successMessage">
+          Your print order has been received. Please allow 2–4 days for Zelie
+          Rose to sign and prepare your print for US shipping in a rigid flat
+          mailer.
+        </p>
+
+        <div class="success-order-list" id="successOrderList"></div>
+
+        <a href="index.html" class="btn btn-primary">Return to Gallery</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const listEl = document.getElementById("successOrderList");
+      const msgEl = document.getElementById("successMessage");
+      try {
+        const raw = sessionStorage.getItem("atelier_last_order");
+        if (raw) {
+          const order = JSON.parse(raw);
+          if (order.name) {
+            msgEl.textContent =
+              "Thank you, " +
+              order.name +
+              ". An order confirmation and shipping update will be sent to " +
+              order.email +
+              ".";
+          }
+          listEl.innerHTML = order.items
+            .map(
+              (item) =>
+                '<div class="success-order-row">' +
+                "<span>" +
+                item.title +
+                " (" +
+                item.sizeLabel +
+                ") &times; " +
+                item.quantity +
+                "</span>" +
+                "<strong>$" +
+                item.price * item.quantity +
+                "</strong>" +
+                "</div>"
+            )
+            .join("") +
+            '<div class="success-order-row" style="margin-top:0.5rem;padding-top:0.65rem;border-top:1px solid #e5e0d8;">' +
+            "<strong>Total</strong><strong>$" +
+            order.total +
+            "</strong></div>";
+        } else {
+          listEl.innerHTML =
+            '<div class="success-order-row"><span>Payment Status</span><strong>Confirmed via Stripe</strong></div>';
+        }
+      } catch (e) {
+        listEl.style.display = "none";
+      }
+      localStorage.removeItem("atelier_sora_cart");
+    })();
+  </script>
+</body>
+</html>

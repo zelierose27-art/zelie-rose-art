@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zelie Rose — 5×7" Matte Art Prints</title>
+  <meta name="description" content="Small-batch 5x7 matte art prints from original 2024 paintings by Zelie Rose, hand-signed on the back and paired with original songs by Jesse Artz." />
+  <meta property="og:title" content="Zelie Rose — 5×7&quot; Matte Art Prints" />
+  <meta property="og:description" content="Original 2024 paintings by Zelie Rose, printed on 5×7&quot; smooth matte paper and paired with original songs by Jesse Artz." />
+  <meta property="og:image" content="assets/prints/golden-bridge.jpg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Minimalist Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Zelie Rose</a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#works" class="active">Works</a>
+        <a href="about.html">About &amp; Studio</a>
+        <a href="#editions">Editions</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Open shopping bag">
+          <span>Bag</span>
+          <span class="cart-count" id="headerCartCount">(0)</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Editorial Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            Original paintings,<br /><em>with soundtracks to match</em>
+          </h1>
+          <p class="hero-subtitle">
+            Each 2024 painting is paired with an original coinciding song by
+            <strong>Jesse Artz</strong> that tells the story behind the piece
+            for an immersive viewing experience. Available as 5×7" smooth matte
+            prints for $14—hand-signed on the back and shipped flat.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#works" class="btn btn-primary">Shop the Prints</a>
+            <a href="about.html" class="btn btn-ghost">About Zelie Rose</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="hero-frame" data-open-print="golden-bridge" role="button" tabindex="0" aria-label="View The Bridge print details">
+            <div class="hero-frame-mat">
+              <img src="assets/prints/golden-bridge.jpg" alt="The Bridge — 5x7 matte art print" />
+            </div>
+          </div>
+          <div class="hero-caption">
+            <span><strong>The Bridge</strong> · 5×7" Matte</span>
+            <span>5 in stock · $14</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery / Print Shop -->
+    <section class="gallery-section" id="works">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">2024 Paintings</h2>
+          </div>
+
+          <div class="filter-controls">
+            <div class="filter-pills" id="collectionFilters" role="tablist" aria-label="Filter by collection">
+              <button type="button" class="filter-pill active" data-collection="All">All Works (4)</button>
+            </div>
+
+            <label class="availability-toggle">
+              <input type="checkbox" id="availableOnlyToggle" />
+              <span>Available only</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid" aria-live="polite">
+          <!-- Populated dynamically from js/catalog.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Archival Quality & Limited Edition Provenance -->
+    <section class="archival-strip" id="editions">
+      <div class="container">
+        <div class="archival-grid">
+          <div class="archival-item">
+            <h3>Immersive Audio Companions</h3>
+            <p>
+              Every painting is paired with an original song by Jesse Artz.
+              Open any artwork to listen while you view and hear the story
+              behind the painting unfold.
+            </p>
+          </div>
+          <div class="archival-item">
+            <h3>5×7" Smooth Matte Finish</h3>
+            <p>
+              Printed on low-glare matte photo paper so colors and brushstrokes
+              stay clear without glossy reflections, sized to fit any standard
+              5×7" frame.
+            </p>
+          </div>
+          <div class="archival-item">
+            <h3>Signed &amp; Shipped Flat</h3>
+            <p>
+              Every print is checked by hand, signed on the back by Zelie Rose,
+              and mailed flat within the US. Please allow 2–4 days for the
+              artist to prepare your order—free shipping over $40.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Artist Teaser -->
+    <section class="studio-teaser">
+      <div class="container studio-teaser-grid">
+        <div class="studio-photo-wrap" data-open-print="floating-cubes" role="button" tabindex="0" style="cursor: pointer;" aria-label="View They Are Here print details">
+          <img src="assets/prints/floating-cubes.jpg" alt="They Are Here (2024) by Zelie Rose" style="aspect-ratio: auto;" />
+        </div>
+        <div class="studio-teaser-copy">
+          <h2>Zelie Rose</h2>
+          <p>
+            Zelie Rose is a 21-year-old artist from New Orleans, currently living
+            in Central Florida. Her work observes and portrays her perception of
+            reality as someone living with schizophrenia—using dramatic color,
+            peaceful whimsy, and quiet suspense to transform inner struggles into
+            art.
+          </p>
+          <div class="hero-cta-row">
+            <a href="about.html" class="btn btn-ghost">Read Full Bio</a>
+            <a href="about.html#commissions" class="btn btn-ghost">Commissions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Zelie Rose</div>
+          <p style="max-width: 320px; margin: 0;">
+            Original paintings and small-batch 5×7" matte prints by Zelie Rose.
+            New Orleans native, based in Central Florida.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Gallery</h4>
+          <ul>
+            <li><a href="index.html#works">All Editions</a></li>
+            <li><a href="about.html">About &amp; Studio</a></li>
+            <li><a href="index.html#editions">Paper &amp; Framing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Collectors</h4>
+          <ul>
+            <li><a href="mailto:zelierose27@gmail.com">zelierose27@gmail.com</a></li>
+            <li><a href="about.html#commissions">Select Commissions</a></li>
+            <li><span>US shipping only · Free over $40</span></li>
+            <li><span>Allow 2–4 days to prepare orders</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Zelie Rose. All rights reserved.</span>
+        <span>All prints hand-signed on the back by the artist.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Print Detail Lightbox Modal -->
+  <div class="modal-backdrop" id="printModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closePrintModal" aria-label="Close artwork details">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-grid">
+        <div class="modal-artwork-col">
+          <div class="modal-art-frame" id="modalArtFrame">
+            <img id="modalImage" src="" alt="" />
+          </div>
+          <div class="view-mode-toggle" role="group" aria-label="Preview style">
+            <button type="button" class="view-mode-btn active" data-view-mode="unframed">Unframed Print</button>
+            <button type="button" class="view-mode-btn" data-view-mode="framed">Framed Preview</button>
+          </div>
+
+          <!-- Accompanying Song Player by Jesse Artz -->
+          <div class="soundtrack-card" id="modalSoundtrackCard">
+            <div class="soundtrack-top">
+              <div class="soundtrack-left">
+                <button type="button" class="soundtrack-play-btn" id="soundtrackPlayBtn" aria-label="Play accompanying song">
+                  &#9654;
+                </button>
+                <div class="soundtrack-meta">
+                  <span class="soundtrack-eyebrow">Listen While Viewing</span>
+                  <div class="soundtrack-title" id="soundtrackTitle"></div>
+                  <div class="soundtrack-artist" id="soundtrackArtist"></div>
+                </div>
+              </div>
+              <div class="soundtrack-bars" aria-hidden="true">
+                <i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+            <div class="soundtrack-progress-wrap" id="soundtrackProgressWrap" style="display: none;">
+              <input type="range" class="soundtrack-scrubber" id="soundtrackScrubber" min="0" max="100" value="0" aria-label="Seek song" />
+              <span class="soundtrack-time" id="soundtrackTime">0:00 / 0:00</span>
+            </div>
+            <div class="soundtrack-embed-wrap" id="soundtrackEmbedWrap" style="display: none;"></div>
+            <p class="soundtrack-note" id="soundtrackNote"></p>
+            <a class="soundtrack-ext-link" id="soundtrackExtLink" href="#" target="_blank" rel="noopener noreferrer" style="display: none;">
+              Open on SoundCloud
+              <svg class="icon" style="width:13px;height:13px;margin-left:3px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+            <audio id="soundtrackAudio" preload="metadata"></audio>
+          </div>
+        </div>
+
+        <div class="modal-info-col">
+          <span class="eyebrow" id="modalCollection"></span>
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <div class="modal-price" id="modalPrice"></div>
+          <p class="modal-description" id="modalDescription"></p>
+
+          <!-- Limited Edition Numbering & Progress -->
+          <div class="edition-box" id="modalEditionBox">
+            <div class="edition-box-top">
+              <span class="edition-box-label" id="modalEditionLabel"></span>
+              <span class="edition-box-status" id="modalEditionStatus"></span>
+            </div>
+            <div class="edition-bar">
+              <div class="edition-bar-fill" id="modalEditionFill"></div>
+            </div>
+            <div class="edition-box-next" id="modalEditionNext"></div>
+          </div>
+
+          <!-- Size Selector -->
+          <div class="size-group-label">
+            <span>Select Print Size</span>
+            <span id="modalDimensions"></span>
+          </div>
+          <div class="size-options" id="modalSizeOptions"></div>
+
+          <!-- Add to Bag or Sold Out Waitlist -->
+          <div id="modalActionArea"></div>
+
+          <div class="modal-specs" id="modalSpecs"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping bag">
+    <div class="cart-header">
+      <h2>Your Bag</h2>
+      <button type="button" class="cart-close" id="closeCartBtn" aria-label="Close shopping bag">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="cart-shipping-note" id="cartShippingNote">
+      US shipping only · Free shipping over $40 (allow 2–4 days to prepare).
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">$0</span>
+      </div>
+      <div class="cart-summary-row">
+        <span>Shipping</span>
+        <span id="cartShipping">$0</span>
+      </div>
+      <div class="cart-summary-row is-total">
+        <span>Estimated Total</span>
+        <span id="cartTotal">$0</span>
+      </div>
+      <button type="button" class="btn btn-primary cart-checkout-btn" id="checkoutBtn">
+        Proceed to Stripe Checkout
+      </button>
+      <p class="stripe-note">Encrypted payment via Stripe · US shipping only · Please allow 2–4 days to prepare</p>
+    </div>
+  </aside>
+
+  <!-- Demo Checkout Fallback Modal (shown locally before Stripe keys are connected) -->
+  <div class="modal-backdrop" id="demoCheckoutModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="demoCheckoutTitle">
+    <div class="modal-dialog checkout-dialog">
+      <button type="button" class="modal-close" id="closeDemoCheckout" aria-label="Close checkout preview">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <h3 id="demoCheckoutTitle">Complete Test Order</h3>
+      <div class="checkout-demo-banner">
+        <strong>Preview Mode:</strong> Live Stripe Checkout activates automatically once deployed with your <code>STRIPE_SECRET_KEY</code> (see <code>README.md</code>). You can test the complete order confirmation flow below.
+      </div>
+      <form id="demoCheckoutForm">
+        <div class="form-field">
+          <label for="collectorName">Collector Name</label>
+          <input id="collectorName" type="text" required placeholder="Elena Vance" />
+        </div>
+        <div class="form-field">
+          <label for="collectorEmail">Email for Order Receipt</label>
+          <input id="collectorEmail" type="email" required placeholder="elena@example.com" />
+        </div>
+        <div class="form-field">
+          <label for="collectorAddress">Shipping Address</label>
+          <input id="collectorAddress" type="text" required placeholder="412 Mercer St, New York, NY" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
+          Place Test Order (<span id="demoCheckoutTotal">$0</span>)
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
